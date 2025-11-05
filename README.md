@@ -8,17 +8,16 @@ A Tampermonkey userscript that tracks credit usage and displays available credit
 - **Per-Message Credit Usage**: Displays credit cost for each AI response
 - **Smart Caching**: Efficiently caches credit data to avoid redundant API calls
 - **Task Completion Monitoring**: Automatically updates credit displays when tasks finish
-- **Chrome Extension Architecture**: Based on the proven Qowlly extension architecture
 
 ## Installation
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) browser extension
-2. Click [here](https://raw.githubusercontent.com/YOUR_USERNAME/lovable-credit-tracker/main/lovable-credit-tracker.user.js) to install the script (replace YOUR_USERNAME with actual username)
+2. Click [here](https://raw.githubusercontent.com/LennartHennigs/lovable-credit-tracker/main/lovable-credit-tracker.user.js) to install the script (replace YOUR_USERNAME with actual username)
 3. The script will automatically activate on https://lovable.dev/*
 
 ## How It Works
 
-The script monitors task completion events and extracts credit usage information from dropdown menus. It uses an event-driven architecture similar to the Qowlly Chrome extension:
+The script monitors task completion events and extracts credit usage information from dropdown menus. It uses an event-driven architecture:
 
 - **Event Emitter System**: Manages credit tracking events
 - **MutationObserver**: Watches for DOM changes and new elements
