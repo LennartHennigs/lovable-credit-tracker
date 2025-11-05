@@ -12,7 +12,7 @@ A Tampermonkey userscript that tracks credit usage and displays available credit
 ## Installation
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) browser extension
-2. Click [here](https://raw.githubusercontent.com/LennartHennigs/lovable-credit-tracker/main/lovable-credit-tracker.user.js) to install the script (replace YOUR_USERNAME with actual username)
+2. Click [here](https://raw.githubusercontent.com/LennartHennigs/lovable-credit-tracker/main/lovable-credit-tracker.user.js) to install the script 
 3. The script will automatically activate on https://lovable.dev/*
 
 ## How It Works
